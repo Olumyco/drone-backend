@@ -1,0 +1,13 @@
+const PAGINATION = {
+    DEFAULT_PAGE_NUMBER: 1,
+
+    DEFAULT_LIMIT: 50
+};
+
+const MIN_LOADING_BATTERY_CAPACITY = 25;
+
+
+export default {
+    PAGINATION,
+    MIN_LOADING_BATTERY_CAPACITY
+};
